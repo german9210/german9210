@@ -1,6 +1,6 @@
 ## Hi there! I'm German Condori 👋
 
-Software Engineer with nearly 10 years in the industry (since 2016), focused on backend and fintech. Currently Sr Backend Engineer at [Clip](https://www.clip.mx/), where I develop, deploy, and monitor features to build robust and scalable products for our merchants. Co-founder & CTO of ProFast. MSc in Cybersecurity.
+Software Engineer with 10 years in the industry (since 2016), focused on backend and fintech. Currently Sr Backend Engineer at [Clip](https://www.clip.mx/), where I develop, deploy, and monitor features to build robust and scalable products for our merchants. Co-founder & CTO of ProFast. MSc in Cybersecurity.
 
 #### Experience 🧑‍💻
 
@@ -14,7 +14,7 @@ Software Engineer with nearly 10 years in the industry (since 2016), focused on 
 
 #### Projects 🚀
 
-- 🏥 **[ProFast](https://play.google.com/store/apps/details?id=com.profastmdz.profastapp&hl=es_AR)** (Co-founder & CTO) — On-demand app connecting users with verified home health & wellness professionals. Firebase architecture with scheduled Cloud Functions and FCM push notifications.
+- 🏥 **[ProFast](https://profast.com.ar/)** (Co-founder & CTO) — On-demand app connecting users with verified home health & wellness professionals. Firebase architecture with scheduled Cloud Functions and FCM push notifications.
 - 🎟️ **[rifita.ar](https://rifita.ar)** (Founder) — Raffle/giveaway platform built end-to-end with Next.js, Firebase, Vercel, Cloudflare and Mercado Pago. Includes Instagram giveaways (Meta OAuth 2.0) and an idempotent email pipeline on Cloud Tasks. *Source is private for security reasons.*
 
 #### Education 🎓
