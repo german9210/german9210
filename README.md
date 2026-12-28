@@ -15,7 +15,7 @@ Software Engineer with 10 years in the industry (since 2016), focused on backend
 #### Projects 🚀
 
 - 🏥 **[ProFast](https://profast.com.ar/)** (Co-founder & CTO) — On-demand app connecting users with verified home health & wellness professionals. Firebase architecture with scheduled Cloud Functions and FCM push notifications.
-- 🎟️ **[rifita.ar](https://rifita.ar)** (Founder) — Raffle/giveaway platform built end-to-end with Next.js, Firebase, Vercel, Cloudflare and Mercado Pago. Includes Instagram giveaways (Meta OAuth 2.0) and an idempotent email pipeline on Cloud Tasks. *Source is private for security reasons.*
+- 🎟️ **[rifita.ar](https://rifita.ar)** (Sole Founder) — Raffle/giveaway platform built end-to-end with Next.js, Firebase, Vercel, Cloudflare and Mercado Pago. Includes Instagram giveaways (Meta OAuth 2.0) and an idempotent email pipeline on Cloud Tasks. *Source is private for security reasons.*
 
 #### Education 🎓
 
